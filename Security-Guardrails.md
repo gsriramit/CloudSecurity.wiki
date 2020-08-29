@@ -7,5 +7,7 @@ Security is an important segment of architecture design. Design for security sho
 
 Attached is the visual representation of the guardrails to be considered for a Security 360. This is not the exhaustive list but for sure the "Must Have" design principles. I presented this diagram in the "Enterprise Security Design Program" and was well received.
 
+![DesignForSecurity](https://drive.google.com/file/d/1Sa3i9_eQ2xg1rCg9220wkOoWWMK6SG2D/view?usp=drivesdk)
+
 
 
